@@ -12,3 +12,5 @@ Folder should look like this:
 -tests
 -submodules
 CMakelists.txt
+
+Add a .github/copilot-instructions.md for new chats reference. 
